@@ -58,6 +58,7 @@ function App() {
   );
 
   const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8001';
+  // const API_URL = 'https://ss1ree-ai-sentinel.hf.space';
 
   // 1. Проверка текущей сессии при загрузке
   useEffect(() => {
